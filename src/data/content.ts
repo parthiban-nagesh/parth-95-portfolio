@@ -14,7 +14,7 @@ export const content = {
   },
   // Labels, window titles, icons and status bars for each section.
   sections: {
-    about: { title: 'About Me', appTitle: 'About Me - Address Book', icon: 'address_book_card.png', description: 'Meet Parthiban Nagesh.' },
+    about: { title: 'About Me', appTitle: 'About Me - Address Book', icon: 'address_book_card.png', description: 'Meet Me :)' },
     projects: { title: 'Projects', appTitle: 'Projects - Explorer', icon: 'executable_gear-0.png', description: 'Engineering and coding projects.' },
     education: { title: 'Education', appTitle: 'Education.doc - Word', icon: 'wordpad_128-0.png', description: 'Education and coursework.' },
     experience: { title: 'Experience', appTitle: 'Experience - Microsoft Mail', icon: 'mailbox_world-0.png', description: 'Professional experience.' },
@@ -22,7 +22,7 @@ export const content = {
   },
   about: {
     toolbar: 'Personal address card', kicker: 'ABOUT ME', greeting: 'Senior Electrical Engineering Student at Texas A&M University',
-    heading: 'Introduction', paragraphs: ['I am a college student with an interest in cybersecurity, networking, and hardware development :)', 'Feel free to reach out to me via email', ' - parthibannagesh@gmail.com'],
+    heading: 'Introduction', paragraphs: ['I am a college student with an interest in cybersecurity, networking, and hardware development', 'Feel free to reach out to me via email', ' - parthibannagesh@gmail.com'],
   },
   projects: {
     path: 'C:\\Portfolio\\Projects', columns: ['Name', 'Type', 'Status'],
@@ -48,12 +48,16 @@ export const content = {
   },
   welcome: {
     windowTitle: 'Welcome.txt - Notepad', helpText: 'About Parthiban Nagesh',
-    text: `Make yourself at home.
+    text: `Welcome to my desktop!
 
-Experiences, projects, and things I love. Open an icon to look inside.
+Feel free to click around and explore the different apps.
 
-Welcome to Parth 95.
+This website will continue to be updated with more content, so check back soon for new sections and projects.
 
-You can type in this Notepad. Edits stay here until you refresh.`,
+Thanks for visiting!
+
+PS. You can edit this text 
+
+PSS. You can reset the text with File -> Restore welcome text`,
   },
 }
