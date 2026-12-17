@@ -1,23 +1,45 @@
 # Progress
 
+## Current milestone
+
+The user pivoted from a bookshelf to a Windows 95 desktop portfolio named Parth 95.
+
 ## Completed
-- React, TypeScript, and Vite starter.
-- Responsive shelf with one book button.
-- Book toggles a readable inline section; close returns focus to the book.
-- Typed content stored separately from presentation.
 
-## Current limitations
-- About Me uses explicitly marked placeholder content.
-- Reader is an inline panel, pending the animated open-book interface.
-- No page turning, extraction animation, final sprites, or deployment yet.
+- Desktop shortcuts and My Computer launcher for About Me, Projects, Education, Experience, and Personal. Journal removed for now.
+- Distinct app views with honest coming-soon content: Address Book, Explorer, Word 95, Microsoft Mail, and media collection.
+- Outline-only window dragging commits on release; preview portal stays above all windows and is removed on release/cancel.
+- Windows 95 taskbar with Start menu, live local clock, stable task-button order and minimize/restore preserving view state.
+- Navy icon selection persists across focus changes. Taskbar space is reserved in movement/resize bounds.
+- Experience mailbox uses selectable entries, Inbox/Archive folders, and a reading pane; it does not send actual email.
+- Website copy is centralized in src/data/content.ts, with TEXT_EDITING.md examples for independent editing.
+- DesktopShortcut supports pointer/touch dragging, viewport bounds, a six-pixel drag threshold, click suppression after dragging, and Alt + arrows for keyboard movement.
+- Word-style Education view follows supplied references with functional font, size, bold/italic/underline, alignment, ruler visibility, zoom, selection and reset controls.
+- Shared DesktopWindow frame with stacking, close, Escape, minimize/maximize/restore, drag and resize.
+- Title bars and grips support pointer capture, touch, and keyboard arrows; Shift moves/sizes faster.
+- Single instance per section: reopening brings it forward.
+- Welcome.txt preserves functional editable Notepad and Help text About Parthiban Nagesh.
+- Classic resize corner uses Window_Header_Resizable.png from the provided GUI ZIP.
+- Tab title Parth 95 and favicon hpprui_223.png.
+- Selected Windows 95 icons and GUI scrollbar/frame/button sprites. Full ZIPs remain in ignored asset-archives.
+- Browser checks: section launching, duplicate prevention, stacking, icon loading, window resizing, and close focus return.
+- Latest browser checks: drag moved Education without opening it; keyboard movement and Enter launch worked; clicking the moved icon worked; Word formatting changed computed font/weight/size and reset correctly; Journal is absent. TypeScript/build/lint pass.
+- New browser checks: Start opens Experience, folders switch, taskbar minimizes/restores Mail and Notepad, mailbox folder state survives minimizing, task-button order stays fixed, clock advances, selected icon remains highlighted, window drag commits within taskbar bounds and removes the outline after release. TypeScript/build/lint pass.
 
-## Next steps
-1. Verify open/close on desktop and mobile, including keyboard input.
-2. Introduce page data and page navigation as the next small milestone.
-3. Add extraction and return animations in Phase 2.
+## Limitations / next steps
 
-## Decisions
-- React state controls whether the reader is visible.
-- Structured TypeScript data is sufficient for now; no Markdown dependency.
-- Use native buttons and CSS; no animation library at this stage.
-- User runs Git commands and commits manually.
+- Resume, project, education, experience and personal content still need the user's actual details.
+- Window/icon positions and window sizes reset on refresh; Notepad edits last only for the session.
+- No backend or deployment yet.
+- The teal wallpaper attachment could not transfer; save it at public/backgrounds/desktop-teal.webp. Solid teal currently works.
+- Touch controls are implemented but not device-tested. Firefox uses a palette fallback for scrollbars.
+- Removed 14 unused legacy book/starter assets and source files after reference checks. Source ZIPs remain archived.
+
+## Architectural decisions
+
+- src/data/content.ts owns editable copy and content arrays. sections.ts owns stable IDs/order. SectionContent supplies layouts. DesktopWindow owns reusable frame behavior.
+- App tracks creation order separately from stacking order and minimized IDs. Taskbar button order is stable; highest visible window is active. Windows stay nonmodal.
+- React and CSS with native buttons and pointer events; no window manager or animation dependency.
+- User manages Git commits manually.
+- Keep artwork provisional and refine one requested asset at a time.
+

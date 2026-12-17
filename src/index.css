@@ -1,20 +1,30 @@
-* {
-  box-sizing: border-box;
+* { box-sizing: border-box; }
+:root {
+  font-family: Tahoma, Verdana, sans-serif;
+  color: #302b24;
+  background: #008080;
+  font-synthesis: none;
+}
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button { font: inherit; cursor: pointer; }
+button:focus-visible { outline: 3px dashed #123f8b; outline-offset: 5px; }
+::selection { background: #224fa0; color: white; }
+.desktop { min-height: 100dvh; padding: 1px 0 24px; isolation: isolate; }
+/* User-selected desktop wallpaper; solid teal remains if the file is absent. */
+.desktop-scenery {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-color: #008080;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+@media (hover: hover) and (pointer: fine) {
+  body { cursor: url('./assets/cursor-arrow.svg') 2 1, default; }
+  button { cursor: url('./assets/cursor-hand.svg') 10 3, pointer; }
+  .word95-paper, .notepad-input, .mail-reader { cursor: text; }
 }
 
-body {
-  margin: 0;
-  min-width: 320px;
-  background: #eee2cb;
-  color: #392b23;
-  font-family: Georgia, 'Times New Roman', serif;
-}
 
-button {
-  font: inherit;
-}
-
-button:focus-visible {
-  outline: 3px solid #315f75;
-  outline-offset: 5px;
-}

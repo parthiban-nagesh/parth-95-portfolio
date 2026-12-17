@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# Local source asset collections; only selected runtime assets are committed.
+/asset-archives/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

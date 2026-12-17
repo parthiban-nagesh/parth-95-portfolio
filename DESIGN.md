@@ -1,8 +1,21 @@
 # Design
 
-- Working browser heading: My Library. Final website name is pending.
-- Direction: cozy 16-bit library, warm wood, parchment, muted book colors.
-- Current milestone uses plain CSS shapes and readable Georgia serif text.
-- Future sprites should share a consistent pixel resolution.
-- Keep controls usable with keyboard and touch; preserve visible focus.
-- Finish the core interaction before polished artwork or complex animations.
+- Name: Parth 95. Tab icon: hpprui_223.png from the supplied Windows 95 archive.
+- Current direction: Windows 95 desktop portfolio. The bookshelf concept is retired.
+- Single-click desktop icons and My Computer launch five independently themed section apps. Journal is removed for now.
+- About: Address Book. Projects: Explorer. Education: Word 95. Experience: Microsoft Mail-style mailbox. Personal: media collection.
+- Desktop icons are freely movable by pointer or Alt + arrows; drag must never open an app. Clamp to viewport and keep keyboard/touch support.
+- Education follows the supplied Word 95 reference screenshots: classic menus/toolbars, Times New Roman default, horizontal/vertical rulers, gray workspace, white document page. Formatting controls work locally; no startup splash screen or full editor is required.
+- Windows are square, gray, raised, with navy active and gray inactive title bars. Taskbar includes Start navigation, open apps, and visitor-local time.
+- Windows can overlap and independently move, resize, minimize, maximize, restore, and close. Never dim or block the desktop.
+- Pointer window movement previews only a dotted outline; actual placement changes on release. Taskbar restores minimized apps and retains their state. Bounds reserve the bottom 40px.
+- Selected desktop and My Computer icons use navy label highlighting and a blue-tinted icon, persisting when focus moves to a window.
+- Website copy and content belong in src/data/content.ts. Keep TEXT_EDITING.md updated so the user can edit content independently.
+- Resize grips use the bottom-right pixels of Window_Header_Resizable.png, preserving the classic small diagonal grip rather than a full striped triangle.
+- Welcome.txt opens the existing functional Notepad. Help text is About Parthiban Nagesh.
+- Use local Tahoma/Courier/Times/Georgia as appropriate to each app. Selected original PNG icons keep sharp pixel edges.
+- The selected desktop texture belongs at public/backgrounds/desktop-teal.webp; solid teal is the fallback while local saving is pending.
+- Keep controls keyboard/touch accessible and window contents scrollable at narrow sizes.
+- Content is provisional. Do not fabricate roles, qualifications, accomplishments, project results, or metrics.
+- Preserve supplied reference art; never copy unowned artwork. Use the user-provided asset archives selectively.
+- Refine individual art assets through image generation only when asked. Avoid repeated wholesale visual redesigns.

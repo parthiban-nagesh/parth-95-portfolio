@@ -1,0 +1,30 @@
+/* Taskbar and Start menu follow classic Windows 95 raised/inset controls. */
+:root { --taskbar-height: 40px; }
+.desktop { padding-bottom: calc(var(--taskbar-height) + 8px); }
+.app-window, .notepad-window { max-height: calc(100dvh - var(--taskbar-height) - 16px); }
+.app-window[data-minimized='true'], .notepad-window[data-minimized='true'] { display: none; }
+.window-drag-outline { position: fixed; z-index: 2000; pointer-events: none; border: 2px dashed #fff; outline: 1px dotted #000; background: transparent; mix-blend-mode: difference; }
+.desktop-shortcut[data-selected='true'] > span { color: #fff; background: #000080; outline: 1px dotted #fff; outline-offset: -1px; }
+.desktop-shortcut[data-selected='true'] > img { filter: brightness(.7) sepia(1) hue-rotate(155deg) saturate(2.5); }
+.explorer-shortcut[data-selected='true'] > span { color: #fff; background: #000080; outline: 1px dotted #fff; outline-offset: -1px; }
+.explorer-shortcut[data-selected='true'] > img { filter: brightness(.7) sepia(1) hue-rotate(155deg) saturate(2.5); }
+.taskbar { position: fixed; z-index: 1000; left: 0; right: 0; bottom: 0; height: var(--taskbar-height); display: flex; align-items: center; gap: 6px; padding: 4px; background: #d4d0c8; border-top: 2px solid #fff; box-shadow: 0 -1px #808080; color: #000; font: 12px Tahoma, sans-serif; }
+.start-button, .task-button { display: flex; align-items: center; gap: 5px; height: 30px; padding: 3px 7px; min-width: 0; border: 2px solid transparent; border-image: url('../assets/window-ui/Windows_Button.png') 2 fill / 2px / 0 stretch; background: #d4d0c8; color: #000; }
+.start-button { flex-shrink: 0; font: 14px Tahoma, sans-serif; }
+.start-button img { width: 22px; height: 22px; image-rendering: pixelated; }
+.start-button[aria-expanded='true'], .task-button[aria-pressed='true'] { border-image-source: url('../assets/window-ui/Windows_Button_Pressed.png'); font-weight: bold; }
+.task-buttons { display: flex; align-items: center; gap: 4px; flex: 1; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+.task-buttons::-webkit-scrollbar { display: none; }
+.task-button { flex: 0 1 180px; min-width: 70px; font-size: 11px; }
+.task-button img { width: 18px; height: 18px; image-rendering: pixelated; flex-shrink: 0; }
+.task-button span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.taskbar-clock { display: grid; place-items: center; height: 30px; min-width: 82px; padding: 3px 8px; flex-shrink: 0; white-space: nowrap; border: 2px solid; border-color: #808080 #fff #fff #808080; font-size: 12px; }
+.start-menu { position: absolute; display: flex; left: 3px; bottom: calc(100% + 2px); width: 260px; max-width: calc(100vw - 8px); max-height: calc(100dvh - 48px); overflow: auto; background: #d4d0c8; border: 3px solid; border-color: #fff #000 #000 #fff; box-shadow: 2px 2px #00000060; }
+.start-brand { writing-mode: vertical-rl; transform: rotate(180deg); background: #808080; color: #ddd; padding: 12px 6px; font: bold 22px Tahoma, sans-serif; }
+.start-menu-items { flex: 1; min-width: 0; padding: 4px; }
+.start-menu-items > p { padding: 5px 10px; margin: 0; font-weight: bold; border-bottom: 1px solid #808080; }
+.start-menu-items button { display: flex; align-items: center; gap: 10px; width: 100%; padding: 8px 10px; border: 0; background: transparent; color: #000; text-align: left; font: 12px Tahoma, sans-serif; }
+.start-menu-items button img { width: 28px; height: 28px; image-rendering: pixelated; }
+.start-menu-items button:hover, .start-menu-items button:focus-visible { background: #000080; color: #fff; }
+.start-menu-footer { border-top: 1px solid #808080; padding: 10px; color: #555; font-size: 10px; }
+@media (max-width: 500px) { .taskbar-clock { min-width: 70px; padding: 3px 5px; } .task-button { min-width: 62px; } }

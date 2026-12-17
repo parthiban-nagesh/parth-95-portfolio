@@ -1,0 +1,16 @@
+/* Real native scrollbars retain scrolling, dragging and keyboard behavior. */
+@supports not selector(::-webkit-scrollbar) {
+  * { scrollbar-color: #c0c0c0 #e0e0e0; scrollbar-width: auto; }
+}
+::-webkit-scrollbar { width: 20px; height: 20px; }
+::-webkit-scrollbar-track { background: #e0e0e0 url('../assets/window-ui/Windows_SideBar_Underside.png') repeat; }
+::-webkit-scrollbar-thumb { min-height: 24px; min-width: 24px; border: 2px solid transparent; border-image: url('../assets/window-ui/Windows_Button.png') 2 fill / 2px / 0 stretch; background-color: #d4d0c8; }
+::-webkit-scrollbar-corner { background: #d4d0c8; }
+::-webkit-scrollbar-button:single-button { display: block; width: 20px; height: 20px; border: 2px solid transparent; border-image: url('../assets/window-ui/Windows_Button.png') 2 / 2px / 0 stretch; background-color: #d4d0c8; background-image: url('../assets/window-ui/Windows_Icons.png'); background-repeat: no-repeat; background-origin: content-box; }
+::-webkit-scrollbar-button:single-button:active { border-image-source: url('../assets/window-ui/Windows_Button_Pressed.png'); }
+::-webkit-scrollbar-button:vertical:decrement { background-position: -16px 0; }
+::-webkit-scrollbar-button:vertical:increment { background-position: 0 0; }
+::-webkit-scrollbar-button:horizontal:decrement { background-image: none; }
+::-webkit-scrollbar-button:horizontal:increment { background-image: none; }
+
+

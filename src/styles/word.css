@@ -1,0 +1,42 @@
+/* Word 95 document view inspired by the supplied screenshots. */
+.app-education { --app-width: 640px; --app-height: 510px; }
+.app-education .app-content { overflow: hidden; }
+.word95 { display: flex; flex-direction: column; height: 100%; min-height: 0; color: #000; background: #c0c0c0; font: 11px Tahoma, sans-serif; }
+.word95-menu { position: relative; display: flex; flex-shrink: 0; flex-wrap: wrap; padding: 1px 4px; }
+.word95-menu details { position: static; }
+.word95-menu summary { list-style: none; padding: 3px 7px; cursor: pointer; }
+.word95-menu summary::-webkit-details-marker { display: none; }
+.word95-menu details[open] summary { background: #000080; color: #fff; }
+.word95-dropdown { position: absolute; left: 4px; top: 100%; width: 220px; max-width: calc(100% - 8px); padding: 4px; z-index: 4; background: #d4d0c8; border: 2px solid; border-color: #fff #000 #000 #fff; box-shadow: 2px 2px #00000040; }
+.word95-dropdown button { display: block; width: 100%; padding: 6px 4px; border: 0; background: transparent; text-align: left; font: inherit; }
+.word95-dropdown button:hover { color: #fff; background: #000080; }
+.word95-dropdown p { margin: 4px; line-height: 1.5; }
+.word95-standard-bar, .word95-format-bar { display: flex; align-items: center; flex-wrap: wrap; gap: 4px; flex-shrink: 0; min-height: 28px; padding: 3px 4px; border: 1px solid; border-color: #fff #808080 #808080 #fff; }
+.word95-document-name { padding: 0 8px; color: #404040; }
+.word95-zoom { display: flex; align-items: center; gap: 4px; margin-left: auto; }
+.word95 select { min-height: 24px; padding: 1px 4px; color: #000; background: #fff; border: 2px inset #ddd; font: 11px Tahoma, sans-serif; }
+.word95-format-bar > select:first-child { width: 142px; }
+.word95-tool-group { display: flex; gap: 2px; padding-left: 4px; border-left: 1px solid #808080; }
+.word95-tool { display: grid; place-items: center; width: 25px; height: 25px; padding: 1px; color: #000; background: #d4d0c8; border: 2px solid transparent; border-image: url('../assets/window-ui/Windows_Button.png') 2 fill / 2px / 0 stretch; font: 14px 'Times New Roman', serif; }
+.word95-tool:active, .word95-tool[aria-pressed='true'] { border-image-source: url('../assets/window-ui/Windows_Button_Pressed.png'); }
+.word95-tool img { width: 16px; height: 16px; image-rendering: pixelated; }
+.alignment-glyph { display: flex; flex-direction: column; gap: 2px; width: 14px; }
+.alignment-glyph span { height: 1px; background: #000; width: 100%; }
+.alignment-glyph span:nth-child(even) { width: 65%; }
+.align-center { align-items: center; }
+.align-right { align-items: flex-end; }
+.align-justify span:nth-child(even) { width: 100%; }
+.word95-workspace { flex: 1; min-height: 0; overflow: auto; background: #808080; }
+.word95-canvas { display: grid; grid-template-columns: 18px minmax(260px, 1fr); grid-template-rows: 20px 1fr; min-height: 100%; }
+.word95-ruler-corner { display: grid; place-items: center; border: 2px inset #ddd; background: #c0c0c0; }
+.word95-horizontal-ruler { display: flex; justify-content: space-around; align-items: center; margin: 2px 16px; background: #fff; border: 1px inset #ccc; color: #333; font: 9px Tahoma, sans-serif; }
+.word95-horizontal-ruler span { flex: 1; text-align: center; border-left: 1px solid #000; }
+.word95-vertical-ruler { grid-row: 2; margin-top: 16px; background: repeating-linear-gradient(0deg, #fff 0 15px, #606060 15px 16px); border: 1px inset #ddd; }
+.word95-page-area { grid-column: 2; grid-row: 2; padding: 16px; }
+.word95-paper { min-height: 420px; padding: 34px 28px; background: #fff; border: 1px solid #222; box-shadow: 2px 2px #444; overflow-wrap: anywhere; line-height: 1.6; }
+.word95-paper h1 { margin: 0 0 28px; font-size: 2em; font-family: inherit; }
+.word95-paper p { margin: 0 0 16px; }
+.without-rulers { display: block; }
+.word95-status { display: flex; gap: 4px; flex-shrink: 0; padding: 3px; }
+.word95-status span { padding: 2px 6px; border: 1px solid; border-color: #808080 #fff #fff #808080; font-size: 10px; }
+.word95-status span:nth-child(2) { flex: 1; }

@@ -1,0 +1,59 @@
+// EDIT YOUR WEBSITE TEXT HERE. See TEXT_EDITING.md for examples.
+// Keep quotation marks, commas and property names; change the text inside them.
+export type ProjectEntry = { name: string; summary: string; type: string; status: string; url?: string }
+export type EducationEntry = { school: string; qualification: string; dates: string; details: string[] }
+export type ExperienceMessage = { id: string; folder: 'inbox' | 'archive'; from: string; subject: string; date: string; body: string[] }
+
+export const content = {
+  site: { title: 'Parth 95', name: 'Parthiban Nagesh' },
+  desktop: {
+    computer: { title: 'My Computer', icon: 'computer-0.png' },
+    welcome: { title: 'Welcome.txt', icon: 'notepad_1-0.png' },
+    computerIntro: "Explore Parthiban's desktop", sectionCountLabel: 'sections',
+    start: 'Start', programs: 'Programs', startDescription: 'Personal website',
+  },
+  // Labels, window titles, icons and status bars for each section.
+  sections: {
+    about: { title: 'About Me', appTitle: 'About Me - Address Book', icon: 'address_book_card.png', description: 'Meet Parthiban Nagesh.' },
+    projects: { title: 'Projects', appTitle: 'Projects - Explorer', icon: 'executable_gear-0.png', description: 'Engineering and coding projects.' },
+    education: { title: 'Education', appTitle: 'Education.doc - Word', icon: 'wordpad_128-0.png', description: 'Education and coursework.' },
+    experience: { title: 'Experience', appTitle: 'Experience - Microsoft Mail', icon: 'mailbox_world-0.png', description: 'Professional experience.' },
+    personal: { title: 'Personal', appTitle: 'Personal - Media Collection', icon: 'mplayer_10-0.png', description: 'Music, favorites, and life outside work.' },
+  },
+  about: {
+    toolbar: 'Personal address card', kicker: 'ABOUT ME', greeting: 'Welcome to my corner of the internet.',
+    heading: 'Introduction', paragraphs: ['This site brings together my work, projects, and personal interests.', 'A fuller introduction is coming soon.'],
+  },
+  projects: {
+    path: 'C:\\Portfolio\\Projects', columns: ['Name', 'Type', 'Status'],
+    heading: 'Projects', paragraphs: ['Project write-ups are coming soon.', 'Engineering, code, and things built along the way.'],
+    entries: [] as ProjectEntry[],
+  },
+  education: {
+    documentName: 'Education.doc', heading: 'Education', paragraphs: ['Education and coursework details are coming soon.'],
+    entries: [] as EducationEntry[],
+  },
+  experience: {
+    folders: { inbox: 'Inbox', archive: 'Archive' }, columns: ['From', 'Subject', 'Date'],
+    emptyFolder: 'This folder is empty.', noSelection: 'Choose an entry to read.',
+    // Replace this placeholder with your real roles. Each message is one entry.
+    messages: [{
+      id: 'coming-soon', folder: 'inbox', from: 'Parth 95', subject: 'Experience coming soon', date: '',
+      body: ['Professional experience entries will be added here.', 'Each message will describe a role, the work involved, and what I learned.'],
+    }] as ExperienceMessage[],
+  },
+  personal: {
+    kicker: 'PERSONAL COLLECTION', heading: 'Beyond the resume',
+    categories: [{ title: 'Music', text: 'Favorite sounds, coming soon.' }, { title: 'Favorites & interests', text: 'More of the person behind the desktop, coming soon.' }],
+  },
+  welcome: {
+    windowTitle: 'Welcome.txt - Notepad', helpText: 'About Parthiban Nagesh',
+    text: `Make yourself at home.
+
+Experiences, projects, and things I love. Open an icon to look inside.
+
+Welcome to Parth 95.
+
+You can type in this Notepad. Edits stay here until you refresh.`,
+  },
+}
