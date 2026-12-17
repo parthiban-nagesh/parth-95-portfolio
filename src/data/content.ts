@@ -21,8 +21,8 @@ export const content = {
     personal: { title: 'Personal', appTitle: 'Personal - Media Collection', icon: 'mplayer_10-0.png', description: 'Music, favorites, and life outside work.' },
   },
   about: {
-    toolbar: 'Personal address card', kicker: 'ABOUT ME', greeting: 'Welcome to my corner of the internet.',
-    heading: 'Introduction', paragraphs: ['This site brings together my work, projects, and personal interests.', 'A fuller introduction is coming soon.'],
+    toolbar: 'Personal address card', kicker: 'ABOUT ME', greeting: 'Senior Electrical Engineering Student at Texas A&M University',
+    heading: 'Introduction', paragraphs: ['I am a college student with an interest in cybersecurity, networking, and hardware development :)', 'Feel free to reach out to me via email', ' - parthibannagesh@gmail.com'],
   },
   projects: {
     path: 'C:\\Portfolio\\Projects', columns: ['Name', 'Type', 'Status'],
