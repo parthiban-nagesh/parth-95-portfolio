@@ -45,7 +45,7 @@ export const content = {
   personal: {
     kicker: 'Hobbies and Interests', heading: 'Beyond the resume',
     categories: [{ title: 'Music', text: 'I love music with all my core. Especially live music. Anything from sitting at a bar listening to Jazz or headbangin at a Metal concert. I will add more specific artists and albums to this section, but right now my favorite song is Return Trip by Electric Wizard. I also love to play guitar, and hope to create some original pieces soon...' }, 
-      { title: 'Reading', text: 'I love to read when I can. My goal is 20 a year, so in 50 years I can say I read a 1000 boos, but it really ends up being closer to 10-15. But I love all different types of fiction, with my current reads being Mother Nights - Kurt Vonnegut, and Foundation - Isaac Asimov. Would love any recs though. I also hosted a book club for a year and a half, and if youd like to check out some of the books we read, head over here -> https://docs.google.com/document/d/1-yqFxgbYr-vaQ9wHi7q9Bpek76bltpc2CkiAL-tBBf4/edit?tab=t.0' }],
+      { title: 'Reading', text: 'I love to read when I can. My goal is 20 books a year, so in 50 years I can say I read a 1000 books, but it really ends up being closer to 10-15. But I love all different types of fiction, with my current reads being Mother Nights by Kurt Vonnegut, and Foundation by Isaac Asimov. Would love any recs though. I also hosted a book club for a year and a half, and if youd like to check out some of the books we read, head over here -> https://docs.google.com/document/d/1-yqFxgbYr-vaQ9wHi7q9Bpek76bltpc2CkiAL-tBBf4/edit?tab=t.0' }],
   },
   welcome: {
     windowTitle: 'Welcome.txt - Notepad', helpText: 'About Parthiban Nagesh',
