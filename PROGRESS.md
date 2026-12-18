@@ -1,5 +1,52 @@
 # Progress
 
+## Experience message links (December 18, 2026)
+
+- Made URLs in experience message bodies clickable, including the Social folder's KANM playlist. Links open in a new tab and long URLs wrap within the reader.
+
+## Personal links (December 18, 2026)
+
+- Removed the KANM link and embed from Personal and changed the book club document to a hyperlink that opens in a new tab.
+- Replaced category embed settings with optional link settings and removed unused iframe styles.
+
+## DOOM game-only window (December 18, 2026)
+
+- Replaced the full-page iframe with a direct canvas using the requested port's hosted WebAssembly engine. The game starts loading immediately when its icon opens the app.
+- Added Restart, loading/error feedback, keyboard and touch controls, and game scaling without distortion. Escape opens the game menu while the canvas has focus. Hidden/minimized windows pause and closing cancels the game loop and input handlers.
+- Build and lint passed. An isolated test with the real engine verified startup, level rendering, menu input, movement, Escape capture, minimize/restore, cleanup, cancelled loading, and download errors. Browser interaction testing was limited by concurrent user input.
+
+## About Me LinkedIn link (December 18, 2026)
+
+- Added a LinkedIn profile link beside the About Me portrait using the profile URL from the resume. Its label and URL are editable under content.about.linkedin.
+
+## DOOM desktop app (December 18, 2026)
+
+- Added DOOM to the desktop, My Computer, and Start menu with a custom retro icon and the existing window controls.
+- Embedded the user's requested diekmann/wasm-fizzbuzz hosted DOOM port, with explicit Launch/Stop controls, a standalone link, and source credit. Game files load from the external host after launch.
+- Labels and URLs are editable under content.doom. This port is silent and includes its original diagnostics.
+- Build and lint passed. Browser inspection showed the embedded port running and rendering. Full keyboard gameplay verification was interrupted by user activity in the browser.
+
+## About Me portrait (December 18, 2026)
+
+- Added the original high-resolution photo to the About Me address card, with a recessed Windows 95 frame and smaller display on narrow screens.
+- Removed the low-resolution treatment and pixelated rendering following the request for the regular photo.
+- Portrait path and alternative text are editable under content.about.portrait. Build and lint passed.
+
+## Personal embeds (December 18, 2026)
+
+- Added embedded views for the KANM Spinitron playlist under Music and the Google Docs book club list under Reading.
+- Kept embed titles, source URLs, and direct links editable in content.personal.categories, with responsive frames and links to open each source separately.
+- Build and lint passed. External page loading still depends on the source service and document sharing permissions.
+
+## Editable experience folders (December 18, 2026)
+
+- Mailbox folders now come from content.experience.folders, including the new Social folder.
+- Matched the IEEE message folder to the organization key and documented adding folders and assigning messages.
+
+## Portfolio icon (December 18, 2026)
+
+- Browser tab and Start button use portfolio-mark.svg, a custom pixel P monogram with a beveled gray frame and navy background. This icon is separate from the section launchers and avoids the official Windows logo.
+
 ## Experience mailbox fix (December 18, 2026)
 
 - Gave the two CAMS messages distinct IDs so each entry selects its own content and React can track rows correctly when switching folders.

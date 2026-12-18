@@ -1,6 +1,6 @@
 # Design
 
-- Name: Parth 95. Tab icon: hpprui_223.png from the supplied Windows 95 archive.
+- Name: Parth 95. Tab icon: portfolio-mark.svg, a custom pixel P monogram with a beveled gray frame and navy background.
 - Current direction: Windows 95 desktop portfolio. The bookshelf concept is retired.
 - Single-click desktop icons and My Computer launch five independently themed section apps. Journal is removed for now.
 - About: Address Book. Projects: Explorer. Resume: Word 95. Experience: Microsoft Mail-style mailbox. Personal: media collection.

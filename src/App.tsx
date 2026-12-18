@@ -13,6 +13,7 @@ import './styles/scrollbars.css'
 import './styles/word.css'
 import './styles/taskbar.css'
 import './styles/mail.css'
+import './styles/doom.css'
 
 const shortcuts = [
   { id: 'computer' as const, ...content.desktop.computer },
