@@ -1,6 +1,6 @@
 /* Word 95 document view inspired by the supplied screenshots. */
-.app-education, .app-resume { --app-width: 640px; --app-height: 510px; }
-.app-education .app-content, .app-resume .app-content { overflow: hidden; }
+.app-resume { --app-width: 640px; --app-height: 510px; }
+.app-resume .app-content { overflow: hidden; }
 .word95 { display: flex; flex-direction: column; height: 100%; min-height: 0; color: #000; background: #c0c0c0; font: 11px Tahoma, sans-serif; }
 .word95-menu { position: relative; display: flex; flex-shrink: 0; flex-wrap: wrap; padding: 1px 4px; }
 .word95-menu details { position: static; }

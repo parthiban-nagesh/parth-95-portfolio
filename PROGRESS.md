@@ -3,7 +3,7 @@
 ## Resume (December 17, 2026)
 
 - Added Resume to the desktop, My Computer, and Start using the existing Word icon and window controls.
-- Shared the Word viewer with Education. Resume includes an editable preview and PDF downloads in the toolbar and File menu.
+- Removed the standalone Education app. Education now appears within Resume. Resume includes an editable preview and PDF downloads in the toolbar and File menu.
 - Added the original PDF under `public/resume/` and documented both update steps in `TEXT_EDITING.md`.
 - Build and lint passed. The source, public, and built PDFs have matching SHA-256 hashes.
 
@@ -13,7 +13,7 @@ The user pivoted from a bookshelf to a Windows 95 desktop portfolio named Parth 
 
 ## Completed
 
-- Desktop shortcuts and My Computer launcher for About Me, Projects, Education, Experience, and Personal. Journal removed for now.
+- Desktop shortcuts and My Computer launcher for About Me, Projects, Experience, Personal, and Resume. Journal removed for now.
 - Distinct app views with honest coming-soon content: Address Book, Explorer, Word 95, Microsoft Mail, and media collection.
 - Outline-only window dragging commits on release; preview portal stays above all windows and is removed on release/cancel.
 - Windows 95 taskbar with Start menu, live local clock, stable task-button order and minimize/restore preserving view state.
@@ -21,7 +21,7 @@ The user pivoted from a bookshelf to a Windows 95 desktop portfolio named Parth 
 - Experience mailbox uses selectable entries, Inbox/Archive folders, and a reading pane; it does not send actual email.
 - Website copy is centralized in src/data/content.ts, with TEXT_EDITING.md examples for independent editing.
 - DesktopShortcut supports pointer/touch dragging, viewport bounds, a six-pixel drag threshold, click suppression after dragging, and Alt + arrows for keyboard movement.
-- Word-style Education view follows supplied references with functional font, size, bold/italic/underline, alignment, ruler visibility, zoom, selection and reset controls.
+- Word-style Resume view follows supplied references with functional font, size, bold/italic/underline, alignment, ruler visibility, zoom, selection and reset controls.
 - Shared DesktopWindow frame with stacking, close, Escape, minimize/maximize/restore, drag and resize.
 - Title bars and grips support pointer capture, touch, and keyboard arrows; Shift moves/sizes faster.
 - Single instance per section: reopening brings it forward.
@@ -35,7 +35,7 @@ The user pivoted from a bookshelf to a Windows 95 desktop portfolio named Parth 
 
 ## Limitations / next steps
 
-- Resume, project, education, experience and personal content still need the user's actual details.
+- Project, experience and personal content still need the user's actual details.
 - Window/icon positions and window sizes reset on refresh; Notepad edits last only for the session.
 - No backend or deployment yet.
 - The teal wallpaper attachment could not transfer; save it at public/backgrounds/desktop-teal.webp. Solid teal currently works.

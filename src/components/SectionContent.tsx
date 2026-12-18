@@ -20,9 +20,8 @@ export function SectionContent({ section }: { section: PortfolioSection }) {
         <div className="explorer-head">{content.projects.columns.map((label) => <span key={label}>{label}</span>)}</div>
         {content.projects.entries.length ? <div className="project-entries">{content.projects.entries.map((project, index) => <article key={index}><h1>{project.url ? <a href={project.url} target="_blank" rel="noreferrer">{project.name}</a> : project.name}</h1><p>{project.type} · {project.status}</p><p>{project.summary}</p></article>)}</div> : <div className="empty-section"><img src={`${import.meta.env.BASE_URL}icons/win95/directory_open_cabinet-0.png`} alt="" /><h1>{content.projects.heading}</h1>{content.projects.paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}</div>}
       </div>
-    case 'education':
     case 'resume':
-      return <WordDocument section={section.id} />
+      return <WordDocument />
     case 'experience': return <ExperienceMail />
     case 'personal':
       return <div className="media-view"><div className="media-display"><img src={`${import.meta.env.BASE_URL}icons/win95/${section.icon}`} alt="" /><div><p>{content.personal.kicker}</p><h1>{content.personal.heading}</h1></div></div><div className="personal-categories">{content.personal.categories.map((category, index) => <fieldset key={index}><legend>{category.title}</legend><p>{category.text}</p></fieldset>)}</div></div>

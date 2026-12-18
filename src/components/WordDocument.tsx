@@ -2,10 +2,10 @@ import { useRef, useState } from 'react'
 import type { CSSProperties } from 'react'
 import { content } from '../data/content'
 
-export function WordDocument({ section }: { section: 'education' | 'resume' }) {
-  const doc = content[section]
-  const title = content.sections[section].title
-  const download = 'pdfPath' in doc && (
+export function WordDocument() {
+  const doc = content.resume
+  const title = content.sections.resume.title
+  const download = (
     <a href={import.meta.env.BASE_URL + doc.pdfPath} download>Download resume (PDF)</a>
   )
   const pageRef = useRef<HTMLElement>(null)
@@ -66,14 +66,14 @@ export function WordDocument({ section }: { section: 'education' | 'resume' }) {
             <article ref={pageRef} className="word95-paper" aria-label={title + ' document'} style={{ fontFamily: font, fontSize: `${size * zoom / 100}pt`, fontWeight: bold ? 'bold' : 'normal', fontStyle: italic ? 'italic' : 'normal', textDecoration: underline ? 'underline' : 'none', textAlign: alignment }}>
               <h1>{doc.heading}</h1>
               {doc.paragraphs.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
-              {'blocks' in doc ? doc.blocks.map((block, index) => (
+              {doc.blocks.map((block, index) => (
                 <section key={index}>
                   {block.heading && <h2>{block.heading}</h2>}
                   {block.title && <h3>{block.title}</h3>}
                   {block.subtitle && <p>{block.subtitle}</p>}
                   <ul>{block.items.map((item) => <li key={item}>{item}</li>)}</ul>
                 </section>
-              )) : doc.entries.map((entry, index) => <section key={index}><h2>{entry.school}</h2><p>{entry.qualification} · {entry.dates}</p>{entry.details.map((paragraph, detailIndex) => <p key={detailIndex}>{paragraph}</p>)}</section>)}
+              ))}
             </article>
           </div>
         </div>

@@ -12,7 +12,6 @@ This is the main file for your website copy. Save changes, then refresh the brow
 | Icon captions, app titles, status lines and icon filenames | sections |
 | About Me greeting and introduction | about |
 | Project introduction and project entries | projects |
-| Word document title, introduction and education entries | education |
 | Resume preview and PDF path | resume |
 | Mailbox folder labels and experience entries | experience |
 | Personal collection heading, music and interests | personal |
@@ -56,7 +55,7 @@ entries: [{
 
 The url field is optional. Add another object separated by a comma for the next project. Update or remove the coming-soon intro when appropriate.
 
-Keep the `as ProjectEntry[]` suffix that is already after the array in content.ts. Likewise, keep `as EducationEntry[]` and `as ExperienceMessage[]` after their respective arrays; these tell TypeScript what fields are allowed.
+Keep the `as ProjectEntry[]` and `as ExperienceMessage[]` suffixes so TypeScript can check the fields in each array.
 
 ## Update the resume
 
@@ -66,21 +65,6 @@ Update both the Word preview and the downloadable PDF whenever your resume chang
 2. Replace `public/resume/Parthiban_Nagesh_Resume.pdf`. If you rename or move it, change `content.resume.pdfPath` to match the path relative to `public/`, without a leading slash. Both download links use this path and Vite's base URL.
 
 Open Resume and compare the preview with the PDF from **Download resume (PDF)** in the toolbar or File menu.
-
-## Add education
-
-Fill education.entries:
-
-```ts
-entries: [{
-  school: "School name",
-  qualification: "Degree or program",
-  dates: "Your dates",
-  details: ["Relevant coursework or an accurate detail."],
-}],
-```
-
-Update education.paragraphs to remove the coming-soon sentence once real details are present.
 
 ## Add experience to the mailbox
 

@@ -1,7 +1,6 @@
 // EDIT YOUR WEBSITE TEXT HERE. See TEXT_EDITING.md for examples.
 // Keep quotation marks, commas and property names; change the text inside them.
 export type ProjectEntry = { name: string; summary: string; type: string; status: string; url?: string }
-export type EducationEntry = { school: string; qualification: string; dates: string; details: string[] }
 export type ExperienceMessage = { id: string; folder: 'inbox' | 'archive'; from: string; subject: string; date: string; body: string[] }
 
 export const content = {
@@ -16,7 +15,6 @@ export const content = {
   sections: {
     about: { title: 'About Me', appTitle: 'About Me - Address Book', icon: 'address_book_card.png', description: 'Meet Me :)' },
     projects: { title: 'Projects', appTitle: 'Projects - Explorer', icon: 'executable_gear-0.png', description: 'Engineering and coding projects.' },
-    education: { title: 'Education', appTitle: 'Education.doc - Word', icon: 'wordpad_128-0.png', description: 'Education and coursework.' },
     experience: { title: 'Experience', appTitle: 'Experience - Microsoft Mail', icon: 'mailbox_world-0.png', description: 'Professional experience.' },
     resume: { title: 'Resume', appTitle: 'Resume.doc - Word', icon: 'wordpad_128-0.png', description: 'Resume' },
     personal: { title: 'Personal', appTitle: 'Personal - Media Collection', icon: 'mplayer_10-0.png', description: 'Music, favorites, and life outside work.' },
@@ -36,23 +34,20 @@ export const content = {
       url: "https://github.com/YOUR_USERNAME/YOUR_REPOSITORY",
     }],
   },
-  education: {
-    documentName: 'Education.doc', heading: 'Education', paragraphs: ['Education and coursework details are coming soon.'],
-    entries: [{
-      school: "School name",
-      qualification: "Degree or program",
-      dates: "Your dates",
-      details: ["Relevant coursework or an accurate detail."],
-    }],
-  },
   experience: {
     folders: { inbox: 'Inbox', archive: 'Archive' }, columns: ['From', 'Subject', 'Date'],
     emptyFolder: 'This folder is empty.', noSelection: 'Choose an entry to read.',
     // Replace this placeholder with your real roles. Each message is one entry.
-    messages: [{
+    messages: [
+    {
       id: 'coming-soon', folder: 'inbox', from: 'Parth 95', subject: 'Experience coming soon', date: '',
       body: ['Professional experience entries will be added here.', 'Each message will describe a role, the work involved, and what I learned.'],
-    }] as ExperienceMessage[],
+    }, 
+    {
+      id: 'coming-soon', folder: 'inbox', from: 'Parth 95', subject: 'Experience coming soon', date: '',
+      body: ['Professional experience entries will be added here.', 'Each message will describe a role, the work involved, and what I learned.'],
+    }
+  ] as ExperienceMessage[],
   },
   resume: {
     documentName: 'Resume.doc',
