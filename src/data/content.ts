@@ -46,7 +46,7 @@ export const content = {
     },
     {
       name: "Fat Cat",
-      summary: "Hardware project that won Best Beginner Hardware Project at TAMUhack 2025. I worked on the embedded systems and hardware engineering aspects of the project, which involved designing and implementing a system that could automatically dispense treats to a cat based on its behavior. The system used ultrasonic sensors to detect the cat's presence and actuators to dispense the treats, with control logic implemented in C/C++. You should click the link to see the demo. It's worth it, I promse.", 
+      summary: "Hardware project that won Best Beginner Hardware Project at TAMUhack 2025. I worked on the embedded systems and hardware engineering aspects of the project, which involved designing and implementing a system that could automatically dispense treats to a cat based on its behavior. The system used ultrasonic sensors to detect the cat's presence and actuators to dispense the treats, with control logic implemented in C/C++. You should click the link to see the demo. It's worth it, I promise.", 
       type: "Hardware Project",
       status: "TAMUhack 2025",
       url: "https://devpost.com/software/fat-cat-4w3uei?_gl=1*3idoat*_gcl_au*MTk0NzIxNDM0NS4xNzk3NTc3NjI3*_ga*MTcwMjk5NDE1MC4xNzk3NTc3NjI4*_ga_0YHJK3Y10M*czE3OTc1Nzc2MjgkbzEkZzEkdDE3OTc1Nzc2MzAkajU4JGwwJGgw",
@@ -67,17 +67,17 @@ export const content = {
     messages: [
     {
       id: 'explanation', folder: 'inbox', from: 'Parth 95', subject: 'Welcome to the mailbox', date: '12/16/2026',
-      body: ['Check out other inboxes to see my previous professional and extracurriculur experience :D', 'Each message will describe a role, the work involved, and what I learned.'],
+      body: ['Check out other inboxes to see my previous professional and extracurricular experience :D', 'Each message will describe a role, the work involved, and what I learned.'],
     }, 
     
     {
       id: 'cams-cybersecurity-2025', folder: 'archive', from: 'CAMS Bluewire', subject: 'Cybersecurity Intern', date: 'June 2025 – August 2025',
-      body: ['Got the experience to work in a SOC environment. From monitoring and working on simple tickets, to shadowing and learning from anyone I could, I learned alot from my time at CAMS Bluewire',],
+      body: ['Got the experience to work in a SOC environment. From monitoring and working on simple tickets, to shadowing and learning from anyone I could, I learned a lot from my time at CAMS Bluewire',],
     },
     {
       id: 'cams-network-engineer-2026', folder: 'archive', from: 'CAMS Bluewire', subject: 'Network Engineer Intern', date: 'May 2026 – August 2026',
       body: ['I enjoyed it so much in 2025, I had to come back a second time. This time around though, I got the chance to get more hands-on experience with networking and infrastructure monitoring.', 
-            'Most importantly though, I got to develop tools that had a direct impact on the SOC team and their ability to monitor their clients. I developed and deployed a self-hosted Zabbix monitoring platform using Docker and Linux to centralize infrastructure health, availability, and performance monitoring while reducing reliance on licensed monitoring software. Most importantly though, I documented it all to be able to pass on to the team there.'],
+            'I got to develop tools that had a direct impact on the SOC team and their ability to monitor their clients. I developed and deployed a self-hosted Zabbix monitoring platform using Docker and Linux to centralize infrastructure health, availability, and performance monitoring while reducing reliance on licensed monitoring software. Most importantly, I documented it all to be able to pass on to the team there.'],
     },
     {
       id: 'eye-level', folder: 'archive', from: 'Eye Level', subject: 'Tutor', date: 'Various summers 2021 – 2023',
@@ -92,12 +92,12 @@ export const content = {
     },
     {
       id: 'the-big-event', folder: 'organization', from: 'The Big Event', subject: 'Staff Assistant', date: 'October 2026 – Present',
-      body: ['Part of the student staff team that organizes and coordinates volunteer logistics between student volunteers and the local community. The Big Event is a yearly event that brings together students together to volunteer in our local area. This can involve housework, cleaning, and other community service activities.'],
+      body: ['Part of the student staff team that organizes and coordinates volunteer logistics between student volunteers and the local community. The Big Event is a yearly event that brings students together to volunteer in our local area. This can involve housework, cleaning, and other community service activities.'],
 
     },
     {
       id: 'kanm', folder: 'organization', from: 'KANM Student Radio', subject: 'Student DJ', date: 'August 2025 - December 2025',
-      body: ['Had the oppurtunity to host my own Radio show on KANM, the student-run radio station at Texas A&M University. Check out the sons I played from my last ever show: https://spinitron.com/KANM/pl/21488658/The-House-House. Best part was being able to make people listen to my music lol.'],
+      body: ['Had the opportunity to host my own Radio show on KANM, the student-run radio station at Texas A&M University. Check out the songs I played from my last ever show: https://spinitron.com/KANM/pl/21488658/The-House-House. Best part was being able to make people listen to my music lol.'],
 
     },
   ] as ExperienceMessage[],
@@ -188,8 +188,8 @@ export const content = {
   personal: {
     kicker: 'Hobbies and Interests', heading: 'Beyond the Resume',
     categories: [
-      { title: 'Music', text: 'I love music with all my core. Especially live music. Anything from sitting at a bar listening to Jazz or headbangin at a Metal concert. I will add more specific artists and albums to this section, but right now my favorite song is Return Trip by Electric Wizard. I also love to play guitar, and hope to create some original pieces soon...' }, 
-      { title: 'Reading', text: 'I love to read when I can. My goal is 20 books a year, so in 50 years I can say I read a 1000 books, but it really ends up being closer to 10-15. But I love all different types of fiction, with my current reads being Mother Nights by Kurt Vonnegut, and Foundation by Isaac Asimov. Would love any recs though. I also hosted a book club for a year and a half, and if youd like to check out some of the books we read, head over here -> ', link: { title: 'Book club reading list', url: 'https://docs.google.com/document/d/1-yqFxgbYr-vaQ9wHi7q9Bpek76bltpc2CkiAL-tBBf4/edit?tab=t.0' } } ] as PersonalCategory[],
+      { title: 'Music', text: 'I love music with all my core. Especially live music. Anything from sitting at a bar listening to jazz or headbangin at a metal concert. Right now my favorite song is Return Trip by Electric Wizard. I also love to play guitar, and hope to create some original pieces soon...' }, 
+      { title: 'Reading', text: 'I love to read when I can. My goal is 20 books a year, so in 50 years I can say I read a 1,000 books, but it really ends up being closer to 10-15. But I love all different types of fiction, with my current reads being Mother Night by Kurt Vonnegut, and Foundation by Isaac Asimov. Would love any recs though. I also hosted a book club for a year and a half, and if you want to check out some of the books we read, head over here -> ', link: { title: 'Book club reading list', url: 'https://docs.google.com/document/d/1-yqFxgbYr-vaQ9wHi7q9Bpek76bltpc2CkiAL-tBBf4/edit?tab=t.0' } } ] as PersonalCategory[],
   },
   doom: {
     restartLabel: 'Restart game', openLabel: 'Open in new tab',
@@ -220,6 +220,6 @@ Thanks for visiting!
 
 PS. You can edit this text 
 
-PSS. You can reset the text with File -> Restore welcome text`,
+PPS. You can reset the text with File -> Restore welcome text`,
   },
 }
