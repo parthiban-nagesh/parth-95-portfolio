@@ -27,12 +27,26 @@ export const content = {
     path: 'C:\\Portfolio\\Projects', columns: ['Name', 'Type', 'Status'],
     heading: 'Projects', paragraphs: ['Project write-ups are coming soon.', 'Engineering, code, and things built along the way.'],
     entries: [{
-      name: "Project title",
-      summary: "What you built and what you learned.",
-      type: "Web app",
+      name: "Accent Coach",
+      summary: "A web application that helps users improve their English pronunciation by providing real-time feedback and personalized exercises. I worked directly on the application development and cloud infrastructure deployment. The application is built using Python and deployed on a Microsoft Azure Linux virtual machine, with HTTPS configured using Caddy as a reverse proxy.", 
+      type: "Web Application",
       status: "In progress",
-      url: "https://github.com/YOUR_USERNAME/YOUR_REPOSITORY",
-    }],
+      url: "https://github.com/sarrvesh-1710/accent_coach",
+    },
+    {
+      name: "Azure Identity and Access Management Lab",
+      summary: "Part personal project, part documentation of my learning. I deployed Azure infrastructure and configured Microsoft Entra ID to manage user identities and access in a cloud lab environment. I also configured Cisco Duo multifactor authentication for Windows RDP access and troubleshot authentication failures involving user identity and application permissions. This project helped me gain hands-on experience with cloud identity and access management, as well as security best practices for remote access.", 
+      type: "Web Application",
+      status: "June 2025",
+      url: "",
+    },
+    {
+      name: "Fat Cat",
+      summary: "Part personal project, part documentation of my learning. I deployed Azure infrastructure and configured Microsoft Entra ID to manage user identities and access in a cloud lab environment. I also configured Cisco Duo multifactor authentication for Windows RDP access and troubleshot authentication failures involving user identity and application permissions. This project helped me gain hands-on experience with cloud identity and access management, as well as security best practices for remote access.", 
+      type: "Hardware Project",
+      status: "TAMUhack 2025",
+      url: "https://devpost.com/software/fat-cat-4w3uei?_gl=1*3idoat*_gcl_au*MTk0NzIxNDM0NS4xNzk3NTc3NjI3*_ga*MTcwMjk5NDE1MC4xNzk3NTc3NjI4*_ga_0YHJK3Y10M*czE3OTc1Nzc2MjgkbzEkZzEkdDE3OTc1Nzc2MzAkajU4JGwwJGgw",
+    }] as ProjectEntry[],
   },
   experience: {
     folders: { inbox: 'Inbox', archive: 'Archive' }, columns: ['From', 'Subject', 'Date'],
@@ -40,12 +54,18 @@ export const content = {
     // Replace this placeholder with your real roles. Each message is one entry.
     messages: [
     {
-      id: 'coming-soon', folder: 'inbox', from: 'Parth 95', subject: 'Experience coming soon', date: '',
+      id: 'Explanation', folder: 'inbox', from: 'Parth 95', subject: 'Experience coming soon', date: '',
       body: ['Professional experience entries will be added here.', 'Each message will describe a role, the work involved, and what I learned.'],
     }, 
     {
-      id: 'coming-soon', folder: 'inbox', from: 'Parth 95', subject: 'Experience coming soon', date: '',
-      body: ['Professional experience entries will be added here.', 'Each message will describe a role, the work involved, and what I learned.'],
+      id: 'cams-network-engineer-2026', folder: 'archive', from: 'CAMS', subject: 'Network Engineer Intern', date: 'May 2026 – August 2026',
+      body: ['Investigated network and system availability issues through infrastructure monitoring, connectivity testing, and diagnostic analysis to identify potential operational and security concerns. ', 
+            'Deployed a self-hosted Zabbix monitoring platform using Docker and Linux to centralize infrastructure health, availability, and performance monitoring while reducing reliance on licensed monitoring software.'],
+    },
+    {
+      id: 'cams-cybersecurity-2025', folder: 'archive', from: 'CAMS', subject: 'Cybersecurity Intern', date: 'May 2025 – August 2025',
+      body: ['Monitored and troubleshot network-connected hardware and computing systems using Linux diagnostic tools & Wireshark, identifying connectivity and operational issues for further investigation.  ', 
+            'Gained hands-on exposure to enterprise security operations and network infrastructure, assisting with system monitoring, hardware diagnostics, and troubleshooting procedures in a production environment. '],
     }
   ] as ExperienceMessage[],
   },

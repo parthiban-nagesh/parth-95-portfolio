@@ -53,7 +53,7 @@ entries: [{
 }],
 ```
 
-The url field is optional. Add another object separated by a comma for the next project. Update or remove the coming-soon intro when appropriate.
+The url field is optional. Set `url: ""` or remove the url line to show the project title without a link. Add another object separated by a comma for the next project. Update or remove the coming-soon intro when appropriate.
 
 Keep the `as ProjectEntry[]` and `as ExperienceMessage[]` suffixes so TypeScript can check the fields in each array.
 
@@ -84,7 +84,7 @@ messages: [{
 }],
 ```
 
-Keep every id unique. folder must be either "inbox" or "archive". More entries automatically appear as selectable messages. These are portfolio entries; this app does not send or receive real email.
+Keep every id unique across all folders, for example "cams-network-engineer-2026" and "cams-cybersecurity-2025". Duplicate IDs can select the wrong message and leave duplicate rows when switching folders. folder must be either "inbox" or "archive". More entries automatically appear as selectable messages. These are portfolio entries; this app does not send or receive real email.
 
 ## Icons, wallpaper and Windows controls
 

@@ -1,5 +1,10 @@
 # Progress
 
+## Experience mailbox fix (December 18, 2026)
+
+- Gave the two CAMS messages distinct IDs so each entry selects its own content and React can track rows correctly when switching folders.
+- Clarified the unique message ID requirement in TEXT_EDITING.md.
+
 ## Resume (December 17, 2026)
 
 - Added Resume to the desktop, My Computer, and Start using the existing Word icon and window controls.
