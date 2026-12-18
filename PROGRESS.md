@@ -1,5 +1,12 @@
 # Progress
 
+## Resume (December 17, 2026)
+
+- Added Resume to the desktop, My Computer, and Start using the existing Word icon and window controls.
+- Shared the Word viewer with Education. Resume includes an editable preview and PDF downloads in the toolbar and File menu.
+- Added the original PDF under `public/resume/` and documented both update steps in `TEXT_EDITING.md`.
+- Build and lint passed. The source, public, and built PDFs have matching SHA-256 hashes.
+
 ## Current milestone
 
 The user pivoted from a bookshelf to a Windows 95 desktop portfolio named Parth 95.
