@@ -2,7 +2,7 @@
 .notepad-window {
   position: fixed;
   top: clamp(8px, 54px, calc(100dvh - 40px - 340px - 8px));
-  left: 24px;
+  left: max(8px, calc(100vw - 320px - 24px));
   display: flex;
   flex-direction: column;
   width: min(320px, calc(100vw - 32px));

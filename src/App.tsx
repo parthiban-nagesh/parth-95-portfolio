@@ -22,12 +22,12 @@ const shortcuts = [
 
 function App() {
   // Creation order keeps taskbar buttons stable; stack order controls overlap.
-  const [openWindows, setOpenWindows] = useState<WindowId[]>(['computer'])
-  const [windowStack, setWindowStack] = useState<WindowId[]>(['computer'])
+  const [openWindows, setOpenWindows] = useState<WindowId[]>(['computer', 'welcome'])
+  const [windowStack, setWindowStack] = useState<WindowId[]>(['computer', 'welcome'])
   const [minimizedWindows, setMinimizedWindows] = useState<WindowId[]>([])
   const [selectedIcon, setSelectedIcon] = useState<WindowId | null>(null)
   const shortcutRefs = useRef<Partial<Record<WindowId, HTMLButtonElement | null>>>({})
-  const [notepadHasOpened, setNotepadHasOpened] = useState(false)
+  const [notepadHasOpened, setNotepadHasOpened] = useState(true)
   const activeWindow = windowStack.filter((id) => !minimizedWindows.includes(id)).at(-1)
 
   useEffect(() => { document.title = content.site.title }, [])
