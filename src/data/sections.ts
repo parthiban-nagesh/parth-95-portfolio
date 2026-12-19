@@ -1,6 +1,6 @@
 import { content } from './content'
 
-export type SectionId = 'about' | 'projects' | 'education' | 'experience' | 'personal'
+export type SectionId = 'about' | 'projects' | 'experience' | 'personal' | 'resume' | 'doom'
 export type WindowId = SectionId | 'computer' | 'welcome'
 export type PortfolioSection = { id: SectionId; title: string; appTitle: string; icon: string; description: string }
 
@@ -8,7 +8,8 @@ export type PortfolioSection = { id: SectionId; title: string; appTitle: string;
 export const sections: PortfolioSection[] = [
   { id: 'about', ...content.sections.about },
   { id: 'projects', ...content.sections.projects },
-  { id: 'education', ...content.sections.education },
   { id: 'experience', ...content.sections.experience },
   { id: 'personal', ...content.sections.personal },
+  { id: 'resume', ...content.sections.resume },
+  { id: 'doom', ...content.sections.doom },
 ]

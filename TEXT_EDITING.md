@@ -12,7 +12,7 @@ This is the main file for your website copy. Save changes, then refresh the brow
 | Icon captions, app titles, status lines and icon filenames | sections |
 | About Me greeting and introduction | about |
 | Project introduction and project entries | projects |
-| Word document title, introduction and education entries | education |
+| Resume preview and PDF path | resume |
 | Mailbox folder labels and experience entries | experience |
 | Personal collection heading, music and interests | personal |
 | Default Welcome.txt text and Help message | welcome |
@@ -53,26 +53,22 @@ entries: [{
 }],
 ```
 
-The url field is optional. Add another object separated by a comma for the next project. Update or remove the coming-soon intro when appropriate.
+The url field is optional. Set `url: ""` or remove the url line to show the project title without a link. Add another object separated by a comma for the next project. Update or remove the coming-soon intro when appropriate.
 
-Keep the `as ProjectEntry[]` suffix that is already after the array in content.ts. Likewise, keep `as EducationEntry[]` and `as ExperienceMessage[]` after their respective arrays; these tell TypeScript what fields are allowed.
+Keep the `as ProjectEntry[]` and `as ExperienceMessage[]` suffixes so TypeScript can check the fields in each array.
 
-## Add education
+## Update the resume
 
-Fill education.entries:
+Update both the Word preview and the downloadable PDF whenever your resume changes. They are separate and do not sync automatically.
 
-```ts
-entries: [{
-  school: "School name",
-  qualification: "Degree or program",
-  dates: "Your dates",
-  details: ["Relevant coursework or an accurate detail."],
-}],
-```
+1. In `src/data/content.ts`, edit `content.resume.heading` for your name and `paragraphs` for contact information. Each entry in `blocks` can include a section `heading`, a `title`, a `subtitle`, and an `items` list of bullet points. Omit the heading for another entry in the same section.
+2. Replace `public/resume/Parthiban_Nagesh_Resume.pdf`. If you rename or move it, change `content.resume.pdfPath` to match the path relative to `public/`, without a leading slash. Both download links use this path and Vite's base URL.
 
-Update education.paragraphs to remove the coming-soon sentence once real details are present.
+Open Resume and compare the preview with the PDF from **Download resume (PDF)** in the toolbar or File menu.
 
 ## Add experience to the mailbox
+
+URLs beginning with `https://` or `http://` in message body text automatically become clickable links that open in a new tab.
 
 Replace the coming-soon item in experience.messages. One message represents one role or experience:
 
@@ -90,12 +86,22 @@ messages: [{
 }],
 ```
 
-Keep every id unique. folder must be either "inbox" or "archive". More entries automatically appear as selectable messages. These are portfolio entries; this app does not send or receive real email.
+Keep every id unique across all folders, for example "cams-network-engineer-2026" and "cams-cybersecurity-2025". Duplicate IDs can select the wrong message and leave duplicate rows when switching folders. More entries automatically appear as selectable messages. These are portfolio entries; this app does not send or receive real email.
+
+Add folders under `content.experience.folders`. Each key identifies a folder and its value is the displayed label. For example, `organization: 'Social'` creates a Social folder automatically. Assign messages to it with `folder: 'organization'`. Use the key exactly, including capitalization, rather than the displayed label. Folders appear in the order listed and show a message count, including zero for empty folders.
 
 ## Icons, wallpaper and Windows controls
 
+The About Me LinkedIn link is editable under `content.about.linkedin`. Change `label` for its visible text and `url` for your profile address. It opens in a new tab.
+
+DOOM starts loading when its icon opens the app and renders directly on a canvas inside the window. Edit `content.doom` for controls, loading/error text, source credit, and engine URL. Its launcher labels and icon are under `content.sections.doom`. Restart game starts a fresh session. Minimizing pauses the game and preserves its state. Closing the app ends the session. This port has no sound. The canvas scales to the window while keeping its proportions. The engine loads from diekmann's external GitHub Pages host. Open in new tab links to the original hosted page if the game cannot load. No DOOM engine or WAD files are bundled in this repository.
+
+- About Me portrait uses `public/images/parth-portrait.jpg`, the original high-resolution photo. Replace this file to change the image, or edit `content.about.portrait.src` and `alt` for its public path and accessible description. The frame and display size are styled by `.profile-portrait` in `src/App.css`.
+
+Personal links live in `content.personal.categories`. An optional `link` object contains `title` (the visible link text) and `url` (the address opened in a new tab). Reading links to the book club Google Doc. Music has no external link. The document must allow visitors to view it through its sharing settings.
+
 - Selected icon files live in public/icons/win95. Set a section's icon filename under content.sections.
-- Browser favicon is configured separately in index.html and currently uses hpprui_223.png. Its initial tab-title fallback is there too; content.site.title controls the running site's title.
+- Browser favicon is configured separately in index.html and currently uses portfolio-mark.svg. Its initial tab-title fallback is there too; content.site.title controls the running site's title.
 - Desktop wallpaper: public/backgrounds/desktop-teal.webp.
 - Standard Windows UI wording (Close, Bold, File, etc.) is in its component: WindowTitleBar.tsx, WordDocument.tsx, NotepadWindow.tsx, Taskbar.tsx. The main website copy is in content.ts.
 - Legacy books.ts was removed. All portfolio text belongs in content.ts.

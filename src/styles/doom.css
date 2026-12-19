@@ -1,0 +1,13 @@
+.app-doom { --app-width: 750px; --app-height: 600px; }
+.app-doom .app-content { overflow: hidden; }
+.doom-app { display: flex; flex-direction: column; height: 100%; min-height: 0; color: #000; }
+.doom-toolbar { flex-wrap: wrap; gap: 12px; }
+.doom-toolbar button, .doom-gamepad button { padding: 5px 12px; font: inherit; cursor: pointer; }
+.doom-toolbar a { color: #000080; }
+.doom-controls { margin: 0; padding: 8px; font-size: 12px; line-height: 1.5; }
+.doom-screen { position: relative; display: flex; align-items: center; justify-content: center; flex: 1; min-height: 0; overflow: hidden; border: 2px inset #fff; background: #000; }
+.doom-screen canvas { display: block; width: 100%; height: 100%; object-fit: contain; image-rendering: pixelated; }
+.doom-screen canvas:focus-visible { outline: 1px dotted #fff; outline-offset: -3px; }
+.doom-message { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; margin: 0; padding: 24px; background: #181818; color: #fff; text-align: center; line-height: 1.6; }
+.doom-gamepad { display: flex; justify-content: center; flex-wrap: wrap; gap: 4px; padding: 6px; }
+.doom-gamepad button { touch-action: none; user-select: none; }

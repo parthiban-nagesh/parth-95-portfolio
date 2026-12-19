@@ -1,11 +1,11 @@
 # Design
 
-- Name: Parth 95. Tab icon: hpprui_223.png from the supplied Windows 95 archive.
+- Name: Parth 95. Tab icon: portfolio-mark.svg, a custom pixel P monogram with a beveled gray frame and navy background.
 - Current direction: Windows 95 desktop portfolio. The bookshelf concept is retired.
 - Single-click desktop icons and My Computer launch five independently themed section apps. Journal is removed for now.
-- About: Address Book. Projects: Explorer. Education: Word 95. Experience: Microsoft Mail-style mailbox. Personal: media collection.
+- About: Address Book. Projects: Explorer. Resume: Word 95. Experience: Microsoft Mail-style mailbox. Personal: media collection.
 - Desktop icons are freely movable by pointer or Alt + arrows; drag must never open an app. Clamp to viewport and keep keyboard/touch support.
-- Education follows the supplied Word 95 reference screenshots: classic menus/toolbars, Times New Roman default, horizontal/vertical rulers, gray workspace, white document page. Formatting controls work locally; no startup splash screen or full editor is required.
+- Resume follows the supplied Word 95 reference screenshots: classic menus/toolbars, Times New Roman default, horizontal/vertical rulers, gray workspace, white document page. Formatting controls work locally; no startup splash screen or full editor is required.
 - Windows are square, gray, raised, with navy active and gray inactive title bars. Taskbar includes Start navigation, open apps, and visitor-local time.
 - Windows can overlap and independently move, resize, minimize, maximize, restore, and close. Never dim or block the desktop.
 - Pointer window movement previews only a dotted outline; actual placement changes on release. Taskbar restores minimized apps and retains their state. Bounds reserve the bottom 40px.
