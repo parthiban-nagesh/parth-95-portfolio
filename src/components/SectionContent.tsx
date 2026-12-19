@@ -3,9 +3,11 @@ import { content } from '../data/content'
 import { WordDocument } from './WordDocument'
 import { ExperienceMail } from './ExperienceMail'
 import { DoomGame } from './DoomGame'
+import { NetworkMonitor } from './NetworkMonitor'
 
 export function SectionContent({ section }: { section: PortfolioSection }) {
   switch (section.id) {
+    case 'network': return <NetworkMonitor />
     case 'about':
       return <div className="address-book">
         <div className="app-toolbar">{content.about.toolbar}</div>

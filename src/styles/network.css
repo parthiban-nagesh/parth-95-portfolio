@@ -1,0 +1,39 @@
+.app-network { --app-width: 750px; --app-height: 610px; }
+.network-monitor { padding: 5px; color: #101010; font: 12px Tahoma, sans-serif; }
+.network-toolbar { display: flex; gap: 8px; align-items: center; padding: 5px; }
+.network-target { flex: 1; min-width: 0; background: #fff; border: 2px inset #ddd; padding: 6px; overflow-wrap: anywhere; }
+.network-monitor button { border: 2px outset #e5e5e5; background: #d4d0c8; color: #111; padding: 5px 12px; }
+.network-monitor button:active, .network-monitor button[aria-pressed=true] { border-style: inset; background: #e5e1dc; }
+.network-monitor button:disabled { color: #666; cursor: default; }
+.network-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 6px; border: 1px inset #eee; }
+.network-meta > span:last-child { margin-left: auto; color: #444; font-size: 11px; }
+.network-indicator { width: 10px; height: 10px; background: #888; border: 1px solid #333; }
+.network-indicator.up { background: #229936; }.network-indicator.down { background: #c52b26; }.network-indicator.unknown { background: #b38c30; }
+.network-warning { padding: 8px; background: #fff1c3; border: 1px solid #ad863b; margin-top: 5px; overflow-wrap: anywhere; }
+.network-tabs { display: flex; align-items: end; gap: 2px; margin-top: 8px; }
+.network-tabs button { border-bottom: 0; padding: 7px 14px; }
+.network-panel { border: 2px inset #e4e4e4; background: #e5e1dc; padding: 8px; }
+.network-intro { margin: 0 0 8px; padding: 8px; background: #f7f6f3; border: 1px solid #aaa; line-height: 1.5; }
+.network-metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 6px; }
+.network-metrics > div { background: #fff; border: 2px inset #ddd; padding: 9px; min-width: 0; }
+.network-metrics span, .network-metrics small { display: block; color: #505050; font-size: 10px; }
+.network-metrics strong { display: block; font: bold 22px 'Courier New', monospace; margin: 8px 0; color: #003c38; }
+.network-monitor fieldset { min-width: 0; border: 2px groove #fff; margin: 10px 0 0; padding: 8px; }
+.network-monitor legend { padding: 0 5px; font-weight: bold; }
+.network-graph { background: #132820; color: #c9f9cf; }
+.network-graph legend { background: #e5e1dc; color: #111; }
+.network-graph-meta { display: flex; justify-content: space-between; font: 11px 'Courier New', monospace; }
+.network-chart { display: flex; height: 112px; margin: 8px 0; gap: 6px; }
+.network-axis { display: flex; flex-direction: column; justify-content: space-between; align-items: end; font: 10px 'Courier New', monospace; min-width: 40px; }
+.network-bars { flex: 1; display: flex; gap: 3px; align-items: end; padding: 0 3px; position: relative; border-left: 1px solid #729d78; border-bottom: 1px solid #729d78; background: repeating-linear-gradient(to top, transparent 0, transparent calc(25% - 1px), #31513b calc(25% - 1px), #31513b 25%); }
+.network-bar-slot { flex: 0 1 calc(100% / 30); min-width: 2px; height: 100%; display: flex; align-items: end; }
+.network-bar { width: 100%; background: #8fe19b; }.network-bar.failed { background: #ed837b; }
+.network-empty { margin: auto; color: #c9f9cf; font: 11px 'Courier New', monospace; text-align: center; }
+.network-details { display: grid; grid-template-columns: minmax(95px, 1fr) 2fr; margin: 0; gap: 7px 12px; overflow-wrap: anywhere; }
+.network-details dt { color: #494949; }.network-details dd { margin: 0; font-family: 'Courier New', monospace; }
+.network-table-scroll { overflow-x: auto; }
+.network-table { width: 100%; border-collapse: collapse; font-size: 11px; background: #fff; table-layout: auto; }
+.network-table th, .network-table td { text-align: left; vertical-align: top; padding: 7px 5px; border: 1px solid #b1b1b1; overflow-wrap: anywhere; max-width: 360px; }
+.network-table th { background: #d4d0c8; }.network-table td { font-family: 'Courier New', monospace; }
+.network-note { font-size: 11px; line-height: 1.5; color: #4b4b4b; margin: 9px 0 0; }
+@media (max-width: 520px) { .network-panel { padding: 5px; }.network-metrics { grid-template-columns: repeat(2,minmax(0,1fr)); }.network-metrics strong { font-size: 18px; }.network-meta > span:last-child { margin-left: 0; }.network-tabs button { padding: 7px 9px; }.network-table th,.network-table td { max-width: 180px; } }

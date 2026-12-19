@@ -14,6 +14,7 @@ export const content = {
   },
   // Labels, window titles, icons and status bars for each section.
   sections: {
+    network: { title: 'Network Monitor', appTitle: 'Network Monitor - Diagnostics', icon: 'mailnews_12-0.png', description: 'Live HTTPS, DNS and TLS probes.' },
     doom: { title: 'DOOM', appTitle: 'DOOM', icon: 'doom-game.svg', description: 'DOOM · WebAssembly port by diekmann' },
     about: { title: 'About Me', appTitle: 'About Me - Address Book', icon: 'address_book_card.png', description: 'Meet Me :)' },
     projects: { title: 'Projects', appTitle: 'Projects - Explorer', icon: 'executable_gear-0.png', description: 'Engineering and coding projects.' },
