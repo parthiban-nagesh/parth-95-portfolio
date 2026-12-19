@@ -2,8 +2,12 @@ import { Resolver } from 'node:dns/promises'
 import { request } from 'node:https'
 import type { IncomingMessage, ServerResponse } from 'node:http'
 import type { TLSSocket } from 'node:tls'
-import { MONITOR_TARGET, SECURITY_HEADERS } from '../src/lib/network.ts'
 import type { DnsRecord, NetworkSnapshot } from '../src/lib/network.ts'
+
+// Keep the function's runtime dependencies self-contained. Vercel emits this
+// file as JavaScript and does not retain the frontend's TypeScript modules.
+const MONITOR_TARGET = 'www.parthibannagesh.com'
+const SECURITY_HEADERS = ['strict-transport-security', 'content-security-policy', 'x-content-type-options', 'x-frame-options', 'referrer-policy', 'permissions-policy']
 
 const CACHE_MS = 30_000
 let latest: NetworkSnapshot | undefined
