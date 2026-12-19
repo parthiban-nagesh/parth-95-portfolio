@@ -14,6 +14,7 @@ export const content = {
   },
   // Labels, window titles, icons and status bars for each section.
   sections: {
+    lab: { title: 'Network Lab', appTitle: 'Network Lab - IPv4 Simulator', icon: 'network_three_pcs-0.png', description: 'Browser-based IPv4 network simulator.' },
     network: { title: 'Network Monitor', appTitle: 'Network Monitor - Diagnostics', icon: 'mailnews_12-0.png', description: 'Live HTTPS, DNS and TLS probes.' },
     doom: { title: 'DOOM', appTitle: 'DOOM', icon: 'doom-game.svg', description: 'DOOM · WebAssembly port by diekmann' },
     about: { title: 'About Me', appTitle: 'About Me - Address Book', icon: 'address_book_card.png', description: 'Meet Me :)' },

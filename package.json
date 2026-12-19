@@ -7,6 +7,7 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
+    "test:network-lab": "node --test tests/network-lab.test.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

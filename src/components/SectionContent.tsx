@@ -4,9 +4,11 @@ import { WordDocument } from './WordDocument'
 import { ExperienceMail } from './ExperienceMail'
 import { DoomGame } from './DoomGame'
 import { NetworkMonitor } from './NetworkMonitor'
+import { NetworkLab } from './NetworkLab'
 
 export function SectionContent({ section }: { section: PortfolioSection }) {
   switch (section.id) {
+    case 'lab': return <NetworkLab />
     case 'network': return <NetworkMonitor />
     case 'about':
       return <div className="address-book">

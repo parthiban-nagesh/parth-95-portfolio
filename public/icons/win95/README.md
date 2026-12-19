@@ -15,6 +15,9 @@ Save the selected PNGs here without renaming:
 - mailbox_world-0.png: Experience / Microsoft Mail.
 - mailnews_12-0.png: mailbox folder and entry envelope.
 - mplayer_10-0.png: Personal media collection.
+- network_three_pcs-0.png: Network Lab launcher.
+- decpsmw4_printserver-0.png: Network Lab switch representation.
+- modemui_703-0.png: Network Lab router representation.
 
 These paths are configured in src/components/WindowTitleBar.tsx and src/App.tsx.
 Missing window icons fall back to computer-0.png.
